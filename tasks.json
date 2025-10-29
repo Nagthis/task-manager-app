@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Preparar informe mensual",
+    "description": "Reunir datos y redactar el informe de progreso del proyecto.",
+    "userId": null,
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Reunión con el equipo",
+    "description": "Organizar y asistir a la reunión semanal del equipo de desarrollo.",
+    "userId": null,
+    "completed": false
+  }
+]

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Tareas Colaborativa</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Gestor de tareas colaborativas</h1>
+    </header>
+    <main>
+        <section id="usuarios">
+            <h2>Usuarios</h2>
+            <form id="user-form">
+                <input type="text" id="user-name" placeholder="Nombre de usuario" required>
+                <button type="submit">Agregar usuario</button>
+            </form>
+            <ul id="user-list" class="lista-usuarios"></ul>
+        </section>
+
+        <section id="tareas">
+            <h2>Tareas</h2>
+            <form id="task-form">
+                <input type="text" id="task-title" placeholder="Título de la tarea" required>
+                <input type="text" id="task-desc" placeholder="Descripción de la tarea" required>
+                <select id="task-user">
+                    <option value="">-- Asignar a usuario --</option>
+                </select>
+                <button type="submit" id="task-submit-btn">Agregar tarea</button>
+                <button type="button" id="task-cancel-btn" class="hidden">Cancelar</button>
+            </form>
+            <table id="task-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Título</th>
+                        <th>Descripción</th>
+                        <th>Usuario</th>
+                        <th>Completada</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="estadisticas">
+            <h2>Estadísticas de avance</h2>
+            <div id="stats-container">
+            </div>
+        </section>
+
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
